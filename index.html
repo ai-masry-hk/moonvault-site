@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoonVault - desktop records app</title>
+<meta name="description" content="MoonVault is a Windows desktop app that keeps a small shop's daily records in a Google Sheet in your own Google Drive.">
+<style>
+  :root { --ink:#231a1c; --muted:#6b5b5f; --brand:#6b2136; --cream:#faf6f1; --line:#e6dcd4; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--cream); }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 22px 64px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:34px; }
+  .mark { width:38px; height:38px; border-radius:10px; background:var(--brand); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; }
+  h1 { font-size:30px; line-height:1.2; margin:0 0 10px; letter-spacing:-.01em; }
+  h2 { font-size:19px; margin:34px 0 10px; }
+  p, li { color:var(--ink); }
+  .lead { font-size:18px; color:var(--muted); margin:0 0 8px; }
+  ul { padding-inline-start:22px; }
+  li { margin:6px 0; }
+  a { color:var(--brand); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:22px 0; }
+  .small { color:var(--muted); font-size:14px; }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  .ar { direction:rtl; text-align:right; }
+  .ar h2 { font-size:19px; }
+  footer { margin-top:48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">M</div>
+    <strong>MoonVault</strong>
+  </header>
+
+  <h1>MoonVault</h1>
+  <p class="lead">A Windows desktop app that keeps a small shop's daily records, stored in a Google Sheet in your own Google Drive.</p>
+
+  <div class="card">
+    <p style="margin:0"><strong>Your data stays in your own Google account.</strong> MoonVault has no server of its own and keeps no copy of your records. The spreadsheet it creates belongs to you and lives in your Drive.</p>
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Records the shop's daily work in one place: orders, cashier closing, collections and returns.</li>
+    <li>Writes everything to a Google Sheet that the app creates in your Google Drive, so you can open, print or share that sheet yourself at any time.</li>
+    <li>Works offline. Changes made without a connection are queued on the device, encrypted, and written to your sheet when the connection comes back.</li>
+    <li>Keeps a local login passcode on the device so the program is not left open to anyone who picks up the machine.</li>
+    <li>Can email you a summary from your own Gmail account, only when you ask it to.</li>
+  </ul>
+
+  <h2>What it asks for when you connect Google</h2>
+  <ul>
+    <li><strong>Create and edit its own spreadsheet</strong> in your Drive. The app can only reach files it created itself, not the rest of your Drive.</li>
+    <li><strong>Send email as you</strong>, used only for the reports you ask the app to send.</li>
+  </ul>
+  <p>MoonVault does not read your other files, your contacts, or your mail.</p>
+
+  <h2>Getting started</h2>
+  <p>Install the program on a Windows PC, connect the Google account whose Drive should hold the sheet, and choose a passcode. The app creates the sheet for you on first run.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a> - what the app stores and where.</p>
+
+  <hr>
+
+  <div class="ar">
+    <h2>بالعربي</h2>
+    <p>MoonVault برنامج ويندوز بيسجّل شغل المحل اليومي: الأوردرات، تقفيل الكاشير، التحصيل، والمرتجعات. كل البيانات بتتخزن في شيت جوجل داخل حساب جوجل بتاعك انت، مش على أي سيرفر بتاعنا.</p>
+    <ul>
+      <li>البرنامج بيعمل شيت لوحده في الدرايف بتاعك، وانت تقدر تفتحه وتطبعه وتشاركه وقت ما تحب.</li>
+      <li>بيشتغل من غير نت، وأي تعديل بيتحفظ مشفّر على الجهاز وبيتنزل على الشيت أول ما النت يرجع.</li>
+      <li>بيطلب صلاحية على الشيت اللي عمله بنفسه بس، وصلاحية يبعت إيميل من حسابك في الحالات اللي انت تطلبها.</li>
+      <li>بيقرأش ملفاتك التانية ولا إيميلاتك ولا جهات الاتصال.</li>
+    </ul>
+    <p><a href="privacy.html">سياسة الخصوصية</a></p>
+  </div>
+
+  <footer>
+    MoonVault is a desktop records app for small shops. Contact: <a href="mailto:ai.masry.hk@gmail.com">ai.masry.hk@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
